@@ -102,7 +102,6 @@ def download(url, output, quality, video, playlist):
             "--no-warnings",
             "--sleep-requests", "2",
             "--sleep-interval", "3",
-            "--extractor-args", "youtube:player_client=ios,android,web",
             url,
         ]
         mode = "video"
@@ -127,7 +126,6 @@ def download(url, output, quality, video, playlist):
             "--no-warnings",
             "--sleep-requests", "2",
             "--sleep-interval", "3",
-            "--extractor-args", "youtube:player_client=ios,android,web",
             url,
         ]
         mode = "audio"
